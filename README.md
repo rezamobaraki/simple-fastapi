@@ -4,7 +4,7 @@
   <a href="https://fastapi.tiangolo.com"><img src="https://fastapi.tiangolo.com/img/logo-margin/logo-teal.png" alt="FastAPI"></a>
 </p>
 
-Hello friends of this [Mr.Rezoo](https://www.linkedin.com/in/mrrezoo/)
+Hello friends of this [Reza Mobaraki](https://www.linkedin.com/in/reza-mobaraki/)
 
 ## Table of contents
 
@@ -73,7 +73,7 @@ main => your own file where you write functions and define routes
 
 ## Contributors
 
-* [MrRezoo](https://github.com/MrRezoo)
+* [rezamobaraki](https://github.com/rezamobaraki)
 
 ## License
 
